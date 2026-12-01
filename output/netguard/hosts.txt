@@ -1,5 +1,5 @@
 # NetGuard Host Aggregator
-# Generated at: 2026-12-01T09:06:11.480679+00:00
+# Generated at: 2026-12-01T09:07:58.583803+00:00
 # Generated automatically by GitHub Actions
 # Format: 0.0.0.0 domain
 
@@ -65104,7 +65104,11 @@
 0.0.0.0 apm.crittercism.com
 0.0.0.0 apm.relationshipone.com
 0.0.0.0 apm.tnet.nl
+0.0.0.0 apm.tracking.shopee.co.id
+0.0.0.0 apm.tracking.shopee.com.my
 0.0.0.0 apm.tracking.shopee.ph
+0.0.0.0 apm.tracking.shopee.sg
+0.0.0.0 apm.tracking.shopee.vn
 0.0.0.0 apm.volccdn.com
 0.0.0.0 apm.windshieldweather.com
 0.0.0.0 apm.yahoo.co.jp
@@ -292370,7 +292374,10 @@
 0.0.0.0 log-bizlive.zadn.vn
 0.0.0.0 log-bridge-mobile.kr.karrotmarket.com
 0.0.0.0 log-busoni.tt.omtrdc.net
+0.0.0.0 log-collector.shopee.co.id
+0.0.0.0 log-collector.shopee.com.my
 0.0.0.0 log-collector.shopee.ph
+0.0.0.0 log-collector.shopee.sg
 0.0.0.0 log-collector.shopee.vn
 0.0.0.0 log-collector.svctr.zynga.com
 0.0.0.0 log-collectors-73517960.us-east-1.elb.amazonaws.com
@@ -489441,8 +489448,16 @@
 0.0.0.0 ubt-sgp.travix.com
 0.0.0.0 ubt-sgp.trip.com
 0.0.0.0 ubt-sin.tripcdn.com
+0.0.0.0 ubt.tracking.shopee.co.id
+0.0.0.0 ubt.tracking.shopee.com.my
 0.0.0.0 ubt.tracking.shopee.ph
+0.0.0.0 ubt.tracking.shopee.sg
+0.0.0.0 ubt.tracking.shopee.vn
+0.0.0.0 ubta.tracking.shopee.co.id
+0.0.0.0 ubta.tracking.shopee.com.my
 0.0.0.0 ubta.tracking.shopee.ph
+0.0.0.0 ubta.tracking.shopee.sg
+0.0.0.0 ubta.tracking.shopee.vn
 0.0.0.0 ubteam.tt.omtrdc.net
 0.0.0.0 ubtypconlbqil.site
 0.0.0.0 ubudget02.net.daraz.com
