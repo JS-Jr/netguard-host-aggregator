@@ -56,8 +56,53 @@ jobs:
         run: |
           python engine/aggregator.py
 
-      # 6. Publish generated files
+      # 6. Check whether host entries changed
+      - name: Check host-entry changes
+        id: host_diff
+        env:
+          RUN_EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$RUN_EVENT" = "workflow_dispatch" ]; then
+            echo "Manual run: bypassing host-entry change check."
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import subprocess
+          from pathlib import Path
+
+          hosts_path = "output/netguard/hosts.txt"
+          generated = Path(hosts_path).read_text(encoding="utf-8")
+
+          try:
+              previous = subprocess.check_output(
+                  ["git", "show", f"HEAD:{hosts_path}"],
+                  text=True,
+                  encoding="utf-8"
+              )
+          except subprocess.CalledProcessError:
+              previous = None
+
+          def host_entries(content):
+              return {
+                  line.strip()
+                  for line in content.splitlines()
+                  if line.strip() and not line.lstrip().startswith("#")
+              }
+
+          changed = previous is None or host_entries(previous) != host_entries(generated)
+          print(f"changed={'true' if changed else 'false'}")
+
+          if changed:
+              print("Host entries changed; generated files will be committed.")
+          else:
+              print("Host entries are identical; skipping automatic commit.")
+          PY
+
+      # 7. Publish generated files only when required
       - name: Commit generated blocklist
+        if: steps.host_diff.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -68,5 +113,5 @@ jobs:
             git commit -m "Update NetGuard blocklist"
             git push
           else
-            echo "No changes detected."
+            echo "No generated-file changes to commit."
           fi
