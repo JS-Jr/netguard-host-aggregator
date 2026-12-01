@@ -1,5 +1,5 @@
 # NetGuard Host Aggregator
-# Generated at: 2026-12-01T09:13:39.266981+00:00
+# Generated at: 2026-12-01T09:19:52.752587+00:00
 # Generated automatically by GitHub Actions
 # Format: 0.0.0.0 domain
 
@@ -146666,6 +146666,7 @@
 0.0.0.0 dhlpl.cfd
 0.0.0.0 dhlpndb.eu.cc
 0.0.0.0 dhlpolska.edgeone.cool
+0.0.0.0 dhlpxlfdf.top
 0.0.0.0 dhlpxmpxx.top
 0.0.0.0 dhlrqpdon.top
 0.0.0.0 dhlrtza.top
@@ -150111,6 +150112,8 @@
 0.0.0.0 dnldap.administrator-freshegg.net.daraz.com
 0.0.0.0 dnldfsq.top
 0.0.0.0 dnldfth.top
+0.0.0.0 dnlexp.bond
+0.0.0.0 dnlexp.us.cc
 0.0.0.0 dnlists.administrator-freshegg.net.daraz.com
 0.0.0.0 dnlists.login-freshegg.net.daraz.com
 0.0.0.0 dnlkg.rotita.com
@@ -150191,6 +150194,9 @@
 0.0.0.0 dnlvish.icu
 0.0.0.0 dnlvisi.casa
 0.0.0.0 dnlvisi.cfd
+0.0.0.0 dnlvisil.cfd
+0.0.0.0 dnlvisil.cyou
+0.0.0.0 dnlvisil.mom
 0.0.0.0 dnlvisj.bond
 0.0.0.0 dnlvisk.cyou
 0.0.0.0 dnlvisk.icu
@@ -187647,6 +187653,7 @@
 0.0.0.0 fhdd8431.com
 0.0.0.0 fhdnds.mrmarvis.com
 0.0.0.0 fhdsuqjm.com
+0.0.0.0 fhdvcxsdfyy.eu.cc
 0.0.0.0 fhef11.com
 0.0.0.0 fhefrnwqsjozv.site
 0.0.0.0 fhelp-keele-nnw-leis-mc-leisr-ln-1.net.daraz.com
@@ -250825,6 +250832,7 @@
 0.0.0.0 jrghiftjhpkdv.website
 0.0.0.0 jrgsr.revolve.com
 0.0.0.0 jrhameobeihmv.space
+0.0.0.0 jrhfg.eu.cc
 0.0.0.0 jrhfgb.eu.cc
 0.0.0.0 jrhfgq.eu.cc
 0.0.0.0 jrhfgw.eu.cc
