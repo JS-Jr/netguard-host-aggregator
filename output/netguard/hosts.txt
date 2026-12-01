@@ -1,5 +1,5 @@
 # NetGuard Host Aggregator
-# Generated at: 2026-12-01T08:58:45.213651+00:00
+# Generated at: 2026-12-01T09:06:11.480679+00:00
 # Generated automatically by GitHub Actions
 # Format: 0.0.0.0 domain
 
@@ -18233,6 +18233,7 @@
 0.0.0.0 620397.com
 0.0.0.0 621.0-01-lib-oa-1-cf23region.net.daraz.com
 0.0.0.0 6210warmmist.com
+0.0.0.0 621683.eu.cc
 0.0.0.0 62194573.xyz
 0.0.0.0 622668.eu.cc
 0.0.0.0 6227bf19ed.com
@@ -19827,6 +19828,7 @@
 0.0.0.0 7xi9g1.com1.z0.glb.clouddn.com
 0.0.0.0 7xjdieyglr.com
 0.0.0.0 7xkdyg9b8k.com
+0.0.0.0 7xkw2w.tdum.alibaba.com
 0.0.0.0 7xm6spgwu.com
 0.0.0.0 7xq2m9v.cyou
 0.0.0.0 7xsf3h.com1.z0.glb.clouddn.com
@@ -65102,6 +65104,7 @@
 0.0.0.0 apm.crittercism.com
 0.0.0.0 apm.relationshipone.com
 0.0.0.0 apm.tnet.nl
+0.0.0.0 apm.tracking.shopee.ph
 0.0.0.0 apm.volccdn.com
 0.0.0.0 apm.windshieldweather.com
 0.0.0.0 apm.yahoo.co.jp
@@ -148537,7 +148540,6 @@
 0.0.0.0 diseadminsvisionbledpeadminsvisionrtner.net.daraz.com
 0.0.0.0 disec-autumnbled.net.daraz.com
 0.0.0.0 diseconomiiies.info
-0.0.0.0 diseder.weebly.com
 0.0.0.0 disefyqrmsbya.website
 0.0.0.0 disek.net.daraz.com
 0.0.0.0 disenabbal.cyou
@@ -159185,6 +159187,7 @@
 0.0.0.0 dpluginsaganddpluginsopobjects.net.daraz.com
 0.0.0.0 dplus-it-google-v2.net.daraz.com
 0.0.0.0 dplus4keuropewest.cfd
+0.0.0.0 dplusrenewal.com
 0.0.0.0 dpluto1.apac-freshegg.net.daraz.com
 0.0.0.0 dpluto2cument.keele-nnw-leis-mc-leis.net.daraz.com
 0.0.0.0 dpluto2sabled-w-htgb-a.net.daraz.com
@@ -167005,6 +167008,7 @@
 0.0.0.0 eas4.emediate.eu
 0.0.0.0 easa.vcrfgweddfs.shop
 0.0.0.0 eascpark.skin
+0.0.0.0 eascpark.top
 0.0.0.0 easeavino.com
 0.0.0.0 easehomey.com
 0.0.0.0 easelsakhlame.com
@@ -180885,6 +180889,7 @@
 0.0.0.0 evarodexapp-pro.com
 0.0.0.0 evaruzamel.com
 0.0.0.0 evasedebteefardage.cfd
+0.0.0.0 evasepark.sbs
 0.0.0.0 evasiuywadnox.space
 0.0.0.0 evasivejar.com
 0.0.0.0 evasiveloopers.cyou
@@ -264944,7 +264949,6 @@
 0.0.0.0 l1h6k1g8tfq4gu.rest
 0.0.0.0 l1iluyj3jmvo1ul9mr.rest
 0.0.0.0 l1native.com
-0.0.0.0 l1nks.org
 0.0.0.0 l1nlsa.segment53.help
 0.0.0.0 l1oeoguxy.fwq52gimb2cbp2r6uifzp46kpntltth.cyou
 0.0.0.0 l1owmrzjdw.com
@@ -292366,6 +292370,7 @@
 0.0.0.0 log-bizlive.zadn.vn
 0.0.0.0 log-bridge-mobile.kr.karrotmarket.com
 0.0.0.0 log-busoni.tt.omtrdc.net
+0.0.0.0 log-collector.shopee.ph
 0.0.0.0 log-collector.shopee.vn
 0.0.0.0 log-collector.svctr.zynga.com
 0.0.0.0 log-collectors-73517960.us-east-1.elb.amazonaws.com
@@ -484021,6 +484026,7 @@
 0.0.0.0 trifomelan.cyou
 0.0.0.0 triforgestore.com
 0.0.0.0 triforkdashkubernetes-dns-0c18a1cf.net.daraz.com
+0.0.0.0 trifusbott.casa
 0.0.0.0 trigaetarin.shop
 0.0.0.0 trigami.com
 0.0.0.0 triggerinstalls.com
@@ -489435,6 +489441,8 @@
 0.0.0.0 ubt-sgp.travix.com
 0.0.0.0 ubt-sgp.trip.com
 0.0.0.0 ubt-sin.tripcdn.com
+0.0.0.0 ubt.tracking.shopee.ph
+0.0.0.0 ubta.tracking.shopee.ph
 0.0.0.0 ubteam.tt.omtrdc.net
 0.0.0.0 ubtypconlbqil.site
 0.0.0.0 ubudget02.net.daraz.com
@@ -517922,6 +517930,7 @@
 0.0.0.0 wiumlqifnhvl.com
 0.0.0.0 wiusoftware.pro
 0.0.0.0 wiuter.firewall.net.daraz.com
+0.0.0.0 wivancoshop.shop
 0.0.0.0 wivesaccelerateyielded.com
 0.0.0.0 wivowu.my
 0.0.0.0 wivulo.com
@@ -561711,6 +561720,7 @@
 0.0.0.0 yellow-claw-8455.net
 0.0.0.0 yellow-claw-8676.net
 0.0.0.0 yellow-claw-8852.net
+0.0.0.0 yellow-flower-377b.ilovegeniunes.workers.dev
 0.0.0.0 yellow-mouse-eed9.toipi327swt5.workers.dev
 0.0.0.0 yellow-salad-3524.bojerad150idm2.workers.dev
 0.0.0.0 yellow-sea-49f3.a-edilov.workers.dev
