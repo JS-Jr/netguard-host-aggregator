@@ -1,0 +1,20 @@
+sources:
+  - name: adguard
+    url: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+    format: adguard
+    enabled: true
+
+  - name: adguard_tracking
+    url: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+    format: adguard
+    enabled: true
+
+  - name: certpl
+    url: https://hole.cert.pl/domains/domains.txt
+    format: domains
+    enabled: true
+
+  - name: stevenblack
+    url: https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+    format: hosts
+    enabled: true
