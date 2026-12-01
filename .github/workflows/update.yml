@@ -92,12 +92,9 @@ jobs:
               }
 
           changed = previous is None or host_entries(previous) != host_entries(generated)
-          print(f"changed={'true' if changed else 'false'}")
 
-          if changed:
-              print("Host entries changed; generated files will be committed.")
-          else:
-              print("Host entries are identical; skipping automatic commit.")
+          # GITHUB_OUTPUT must contain only valid name=value records.
+          print(f"changed={'true' if changed else 'false'}")
           PY
 
       # 7. Publish generated files only when required
