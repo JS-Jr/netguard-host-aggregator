@@ -1,5 +1,5 @@
 # NetGuard Host Aggregator
-# Generated at: 2026-12-01T09:07:58.583803+00:00
+# Generated at: 2026-12-01T09:13:39.266981+00:00
 # Generated automatically by GitHub Actions
 # Format: 0.0.0.0 domain
 
