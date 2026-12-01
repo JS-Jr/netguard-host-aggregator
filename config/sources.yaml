@@ -22,3 +22,9 @@ sources:
     format: hosts
     category: unified
     enabled: true
+
+  - name: shopee_lazada_tracking
+    url: https://raw.githubusercontent.com/JS-Jr/netguard-host-aggregator/main/config/custom/shopee-lazada-tracking.txt
+    format: domains
+    category: tracking
+    enabled: true
