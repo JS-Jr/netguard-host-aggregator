@@ -1,0 +1,72 @@
+name: Update NetGuard Hosts
+
+on:
+  schedule:
+    - cron: "0 0,12 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - "config/**"
+      - "engine/**"
+      - "requirements.txt"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: netguard-host-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Download repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Install Python
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 3. Install dependencies
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # 4. Run parser tests
+      - name: Run parser tests
+        run: |
+          python -m unittest discover \
+            -s engine \
+            -p "test_*.py" \
+            -v
+
+      # 5. Run aggregation engine
+      - name: Generate NetGuard hosts
+        run: |
+          python engine/aggregator.py
+
+      # 6. Publish generated files
+      - name: Commit generated blocklist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add output/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NetGuard blocklist"
+            git push
+          else
+            echo "No changes detected."
+          fi
