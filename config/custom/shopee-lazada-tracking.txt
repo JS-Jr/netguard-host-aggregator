@@ -1,27 +1,17 @@
-# Curated Shopee and Lazada tracking / telemetry hostnames.
-# Exact hostnames only; no wildcards or marketplace root domains.
-# Shopee regional hostnames are included only where observed in domain intelligence.
+# Curated exact Shopee and Lazada tracking / telemetry hostnames.
+# No wildcards, marketplace root domains, or unverified regional variants.
 
-# Shopee Philippines
+# Shopee Philippines - tracking and telemetry
 ubt.tracking.shopee.ph
 ubta.tracking.shopee.ph
 apm.tracking.shopee.ph
 log-collector.shopee.ph
 
-# Shopee Malaysia, Indonesia, Singapore and Vietnam
-ubt.tracking.shopee.com.my
-ubt.tracking.shopee.co.id
-ubt.tracking.shopee.sg
-ubt.tracking.shopee.vn
-apm.tracking.shopee.vn
-log-collector.shopee.vn
-
-# Lazada / Alibaba advertising and analytics telemetry
-sg.mmstat.com
-gm.mmstat.com
+# Lazada / Alibaba - supplied telemetry hostnames
 7xkw2w.tdum.alibaba.com
-8foog4.tdum.alibaba.com
-8pfd5s.tdum.alibaba.com
-ut.lazada.com
-adashx.ut.lazada.com
-h-adashx.ut.lazada.com
+sg.mmstat.com
+
+# Intentionally not blocked:
+# df.infra.shopee.ph - Shopee infrastructure; could affect app functions.
+# aeis.alicdn.com - Alibaba CDN/assets; could break images or app resources.
+# px-intl.ucweb.com - purpose not sufficiently verified; omitted pending evidence.
