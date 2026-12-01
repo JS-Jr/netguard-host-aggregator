@@ -24,6 +24,7 @@ SOURCES_FILE = ROOT / "output" / "sources.txt"
 
 USER_AGENT = "NetGuard-Host-Aggregator/1.0"
 TIMEOUT = (15, 90)
+MIN_DOMAINS = 1000  # Refuse to publish suspiciously small blocklists.
 
 DOMAIN_PATTERN = re.compile(
     r"^(?=.{1,253}$)"
@@ -223,11 +224,32 @@ def load_sources():
 
 def write_outputs(all_domains, source_counts, source_names):
 
+    # Validate before touching existing output files. This prevents a broken
+    # source/configuration from replacing a previously good blocklist.
+    total_domains = len(all_domains)
+    if total_domains < MIN_DOMAINS:
+        raise ValueError(
+            f"Refusing to publish only {total_domains} domains; "
+            f"minimum expected is {MIN_DOMAINS}"
+        )
+
+    invalid_domains = [
+        domain for domain in all_domains
+        if normalize_domain(domain) != domain
+    ]
+    if invalid_domains:
+        raise ValueError(
+            f"Refusing to publish {len(invalid_domains)} invalid domain entries"
+        )
+
+    generated_at = datetime.now(timezone.utc).isoformat()
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     STATS_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     hosts_content = (
         "# NetGuard Host Aggregator\n"
+        f"# Generated at: {generated_at}\n"
         "# Generated automatically by GitHub Actions\n"
         "# Format: 0.0.0.0 domain\n\n"
     )
@@ -237,14 +259,25 @@ def write_outputs(all_domains, source_counts, source_names):
         for domain in sorted(all_domains)
     )
 
+    # Verify the rendered file before publishing it.
+    entry_count = sum(
+        1 for line in hosts_content.splitlines()
+        if line.startswith("0.0.0.0 ")
+    )
+    if entry_count != total_domains:
+        raise ValueError(
+            f"Output validation failed: expected {total_domains} entries, "
+            f"found {entry_count}"
+        )
+
     HOSTS_FILE.write_text(
         hosts_content,
         encoding="utf-8"
     )
 
     stats = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
-        "total_domains": len(all_domains),
+        "generated_at": generated_at,
+        "total_domains": total_domains,
         "sources": source_counts
     }
 
@@ -259,7 +292,8 @@ def write_outputs(all_domains, source_counts, source_names):
     )
 
     print("\nOutput generated successfully!")
-    print(f"Total unique domains: {len(all_domains)}")
+    print(f"Total unique domains: {total_domains}")
+    print(f"Validated hosts entries: {entry_count}")
     print(f"Hosts file: {HOSTS_FILE}")
 
 
