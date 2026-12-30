@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T05:04:53.789501+00:00",
-  "total_domains": 600076,
+  "generated_at": "2026-12-30T03:54:51.591054+00:00",
+  "total_domains": 600389,
   "sources": {
     "adguard": {
-      "domains_found": 211191,
-      "new_unique_domains": 211191
+      "domains_found": 211581,
+      "new_unique_domains": 211581
     },
     "adguard_tracking": {
       "domains_found": 307307,
       "new_unique_domains": 199138
     },
     "certpl": {
-      "domains_found": 129552,
-      "new_unique_domains": 129551
+      "domains_found": 129475,
+      "new_unique_domains": 129474
     },
     "stevenblack": {
       "domains_found": 85525,
