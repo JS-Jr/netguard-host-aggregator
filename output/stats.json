@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T03:54:51.591054+00:00",
-  "total_domains": 600389,
+  "generated_at": "2026-12-31T04:00:26.906483+00:00",
+  "total_domains": 601065,
   "sources": {
     "adguard": {
-      "domains_found": 211581,
-      "new_unique_domains": 211581
+      "domains_found": 211970,
+      "new_unique_domains": 211970
     },
     "adguard_tracking": {
       "domains_found": 307307,
       "new_unique_domains": 199138
     },
     "certpl": {
-      "domains_found": 129475,
-      "new_unique_domains": 129474
+      "domains_found": 129846,
+      "new_unique_domains": 129845
     },
     "stevenblack": {
-      "domains_found": 85525,
-      "new_unique_domains": 60176
+      "domains_found": 85362,
+      "new_unique_domains": 60092
     },
     "shopee_lazada_tracking": {
       "domains_found": 22,
